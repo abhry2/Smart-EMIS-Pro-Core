@@ -1,6 +1,6 @@
 
 # Smart EMIS Pro Core
-
+ِ
 **An open-source educational technology project by Abhry2.**
 
 Smart EMIS Pro is an educational automation project designed to
